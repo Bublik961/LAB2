@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Элементы решения/">
+    <File Path=".editorconfig" />
+    <File Path="editorconfig" />
+    <File Path="Lab2/.editrconfig" />
+  </Folder>
+  <Project Path="Lab2/Lab2.vcxproj">
+    <BuildDependency Project="StyleChecker/StyleChecker.vcxproj" />
+  </Project>
+  <Project Path="StyleChecker/StyleChecker.vcxproj" />
+</Solution>
